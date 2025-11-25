@@ -12,4 +12,7 @@ public class UserRepository {
         users.add(user);
         return user;
     }
+    public List<User> getAllUsers() {
+        return List.copyOf(users);
+    }
 }

@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Inventory.Area/Inventory.Area.iml" filepath="$PROJECT_DIR$/Inventory.Area/Inventory.Area.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Shop.application/Shop.application.iml" filepath="$PROJECT_DIR$/Shop.application/Shop.application.iml" />
       <module fileurl="file://$PROJECT_DIR$/Shoppers.iml" filepath="$PROJECT_DIR$/Shoppers.iml" />
       <module fileurl="file://$PROJECT_DIR$/User.management/User.management.iml" filepath="$PROJECT_DIR$/User.management/User.management.iml" />
     </modules>

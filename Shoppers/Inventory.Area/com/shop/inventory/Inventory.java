@@ -16,5 +16,5 @@ public class Inventory {
         return List.copyOf(items);
     }
 
-    }
+}
 
